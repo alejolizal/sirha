@@ -1,0 +1,13 @@
+# Frontend Docker ignore
+.git
+.gitignore
+.vscode
+.idea
+.DS_Store
+node_modules
+npm-debug.log*
+yarn.lock
+pnpm-lock.yaml
+
+# Build outputs
+/dist

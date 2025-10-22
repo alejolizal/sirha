@@ -1,0 +1,18 @@
+# Backend Docker ignore
+.git
+.gitignore
+.vscode
+.idea
+*.iml
+.DS_Store
+
+# Build outputs
+/target
+/build
+/dist
+
+# Node leftovers (if any)
+/node_modules
+
+# Logs
+/logs
